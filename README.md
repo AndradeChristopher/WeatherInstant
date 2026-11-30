@@ -2,12 +2,6 @@
 
 A responsive browser-based Weather Monitoring System demonstration built with plain HTML, CSS, and JavaScript for the Chapter 6 Weather Monitoring System case.
 
-## GitHub Pages deployment
-1. Upload the files in this folder to the root of the `main` branch.
-2. In GitHub, open **Settings → Pages**.
-3. Choose **Deploy from a branch**, select `main` and `/(root)`, then save.
-4. Wait for the Pages deployment and open the published URL.
-
 ## Features
 - Weather status dashboard: temperature, humidity, rainfall, pressure, dew point, wind, and visibility.
 - Manual location entry and optional browser geolocation permission.
