@@ -21,19 +21,6 @@ Chapter 6, Section 6.1 identifies Weather Status, Live Updating, Alert, Graphica
 ## Stakeholder interview alignment
 The paired interview materials describe third-party weather data, location selection, manual addresses, profile information, minute-level updates, configurable notifications, feedback, privacy, and travel-path notifications. The application demonstrates related screens and interactions where possible.
 
-## Important limitations — read before presenting
-This is a front-end class demonstration, not a production weather service.
-- Weather readings, forecast, provider comparison, and alerts are simulated. No real weather API or physical sensors are connected.
-- The three provider columns are illustrative sample values, not actual third-party provider integrations.
-- The update timer changes values in the browser only.
-- Browser geolocation requests permission and reads coordinates, but the app does not reverse-geocode coordinates or fetch weather for them.
-- Profile is a browser-session demonstration, not real registration, login, or secure authentication.
-- Feedback is acknowledged in the current browser session and is not transmitted or stored in a server/database.
-- Travel route results are illustrative; there is no routing engine, map, or live travel-alert service.
-- VPN detection/restriction is not implemented. A static GitHub Pages front end cannot securely enforce account or network restrictions.
-- No real notification delivery, backend storage, or emergency alert monitoring is provided.
-- This project is not an emergency alert service. Consult official weather authorities for current warnings.
-
 ## Files
 - `index.html` — application structure and page sections.
 - `style.css` — responsive styling.
