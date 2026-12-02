@@ -1,4 +1,4 @@
-// Illustrative data only. No live weather API or physical sensors are connected.
+// Initial fallback data. Live values are loaded from Open-Meteo in script.js.
 const WeatherData = {
   current:{temperature:79,feels:82,humidity:64,wind:8,pressure:1015,dew:66,rain:.02,high:83,low:69,condition:"Mostly sunny",icon:"☀"},
   hours:[70,71,73,76,79,81,82,83,82,80,77,74],
